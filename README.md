@@ -36,7 +36,17 @@
 </div>
 
 <!-- PROJECTS:START -->
-Loading projects... GitHub Actions will automatically add your repositories here.
+
+### 🚀 [Hritikkumar-2543](https://github.com/Hritikkumar-2543/Hritikkumar-2543)
+No description provided.
+
+**Language:** `Not specified` · ⭐ 0 · 🍴 0
+
+### 🚀 [Student-personal-portfolio](https://github.com/Hritikkumar-2543/Student-personal-portfolio)
+vercel deployment
+
+**Language:** `CSS` · ⭐ 0 · 🍴 0
+
 <!-- PROJECTS:END -->
 
 ---
